@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+imbalanced-learn
+xgboost
+shap
+jupyter
+nbconvert
+nbformat
